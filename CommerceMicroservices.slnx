@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Catalog.Service/Catalog.Service.csproj" />
+  <Project Path="Order.Service/Order.Service.csproj" />
+</Solution>
